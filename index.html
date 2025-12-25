@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Service Desk Monitoring System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Service Desk – Network & Incident Monitoring</h2>
+
+<div class="card">
+  <p><strong>Network Status:</strong>
+    <span id="networkStatus"></span>
+  </p>
+</div>
+
+<div class="card">
+  <h3>Raise Incident Ticket</h3>
+  <input type="text" id="issueInput" placeholder="Describe the issue">
+  <button onclick="raiseTicket()">Submit Ticket</button>
+</div>
+
+<div class="card">
+  <h3>Incident Tickets</h3>
+  <ul id="ticketList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

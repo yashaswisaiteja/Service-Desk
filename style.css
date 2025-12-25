@@ -1,0 +1,35 @@
+body {
+  font-family: Arial;
+  background-color: #f2f2f2;
+  padding: 30px;
+}
+
+h2 {
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 15px auto;
+  width: 360px;
+  border-radius: 8px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 8px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+#networkStatus {
+  font-weight: bold;
+}
